@@ -1,0 +1,573 @@
+
+/* =========================================
+   IDInize Digital Library
+   Stylesheet Version 1.0
+   ========================================= */
+
+:root {
+    --primary: #0B2545;
+    --secondary: #134074;
+    --accent: #0E7490;
+    --background: #F4F7FB;
+    --white: #FFFFFF;
+    --text: #1E293B;
+    --muted: #64748B;
+    --border: #E2E8F0;
+    --radius: 14px;
+    --shadow: 0 4px 18px rgba(11, 37, 69, 0.08);
+}
+
+/* Reset */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Noto Sans Thai", "Sarabun",
+                 Tahoma, Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.container {
+    width: 92%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+
+.site-header {
+    background: var(--primary);
+    color: var(--white);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: var(--shadow);
+}
+
+.header-content {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.brand {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.3;
+}
+
+.brand a {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.brand span {
+    font-size: 12px;
+    color: #BAE6FD;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+nav a {
+    font-size: 15px;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: #67E8F9;
+}
+
+/* Hero */
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        #0B2545,
+        #134074,
+        #0E7490
+    );
+    color: var(--white);
+    padding: 85px 0;
+    text-align: center;
+}
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #BAE6FD;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 54px);
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.hero h2 {
+    font-size: clamp(20px, 3vw, 28px);
+    font-weight: 500;
+    margin: 10px 0;
+}
+
+.hero p {
+    max-width: 760px;
+    margin: 16px auto;
+}
+
+/* Search */
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    max-width: 800px;
+    margin: 36px auto 0;
+    padding: 12px;
+    background: var(--white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    color: var(--text);
+}
+
+.search-box label {
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    padding-left: 8px;
+}
+
+.search-box input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+}
+
+.search-box button {
+    padding: 13px 26px;
+    border: none;
+    border-radius: 8px;
+    background: var(--accent);
+    color: var(--white);
+    font-weight: 600;
+}
+
+.search-box button:hover {
+    background: var(--secondary);
+}
+
+/* Statistics */
+
+.statistics {
+    padding: 32px 0;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 26px 15px;
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+
+.stat-card strong {
+    display: block;
+    color: var(--accent);
+    font-size: 38px;
+    line-height: 1.3;
+}
+
+.stat-card span {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+/* Sections */
+
+.section {
+    padding: 48px 0;
+    scroll-margin-top: 110px;
+}
+
+#home {
+    scroll-margin-top: 110px;
+}
+
+.section-heading {
+    margin-bottom: 28px;
+    border-left: 5px solid var(--accent);
+    padding-left: 16px;
+}
+
+.section-heading h2 {
+    margin: 0;
+    color: var(--primary);
+    font-size: 28px;
+}
+
+.section-heading p {
+    margin: 4px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* Filters */
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    padding: 20px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    margin-bottom: 24px;
+}
+
+.filters label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.filters select {
+    flex: 1;
+    min-width: 150px;
+    max-width: 100%;
+    padding: 11px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--white);
+    color: var(--text);
+}
+
+/* Book Collection */
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(min(100%, 245px), 1fr)
+    );
+    gap: 24px;
+}
+
+.book-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s,
+                box-shadow 0.2s;
+}
+
+.book-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(11,37,69,0.14);
+}
+
+.book-cover {
+    width: 100%;
+    height: 290px;
+    object-fit: contain;
+    background: #E8EFF6;
+    padding: 16px;
+}
+
+.book-card img {
+    display: block;
+}
+
+.book-info,
+.book-content {
+    padding: 20px;
+    flex: 1;
+}
+
+.book-title,
+.book-card h3 {
+    color: var(--primary);
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0 0 12px;
+    overflow-wrap: anywhere;
+}
+
+.book-author,
+.book-meta {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.book-description {
+    font-size: 14px;
+    color: var(--text);
+}
+
+.book-category,
+.category-tag {
+    display: inline-block;
+    padding: 4px 10px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    background: #E0F2FE;
+    color: #075985;
+    font-size: 12px;
+}
+
+.book-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.btn,
+.read-button,
+.book-button {
+    display: inline-block;
+    padding: 10px 16px;
+    background: var(--accent);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.btn:hover,
+.read-button:hover,
+.book-button:hover {
+    background: var(--secondary);
+}
+
+/* Loading and Messages */
+
+#resultCount {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+#loading,
+.empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--muted);
+    grid-column: 1 / -1;
+}
+
+#errorMessage {
+    background: #FEF2F2;
+    color: #991B1B;
+    border: 1px solid #FECACA;
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* About */
+
+.about-section {
+    background: #E8EFF6;
+    border-top: 1px solid var(--border);
+}
+
+.about-section h2 {
+    color: var(--primary);
+}
+
+.about-section p {
+    max-width: 900px;
+}
+
+/* Footer */
+
+.site-footer {
+    background: var(--primary);
+    color: var(--white);
+    text-align: center;
+    padding: 38px 0;
+}
+
+.site-footer h3 {
+    font-size: 22px;
+    margin: 0 0 10px;
+}
+
+.site-footer p {
+    color: #CBD5E1;
+    margin: 6px 0;
+}
+
+.site-footer small {
+    color: #94A3B8;
+}
+
+/* Accessibility */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid #38BDF8;
+    outline-offset: 3px;
+}
+
+/* Tablet and Mobile */
+
+@media (max-width: 768px) {
+
+    .header-content {
+        flex-direction: column;
+        padding: 16px 0;
+        gap: 14px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .hero {
+        padding: 55px 0;
+    }
+
+    .search-box {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-box label {
+        text-align: left;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+
+    .stats-grid {
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 20px 8px;
+    }
+
+    .stat-card strong {
+        font-size: 28px;
+    }
+
+    .stat-card span {
+        font-size: 12px;
+    }
+
+    .filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filters select {
+        width: 100%;
+    }
+
+    .section {
+        padding: 35px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+    .section,
+    #home {
+        scroll-margin-top: 155px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .book-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .book-cover {
+        height: 320px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .eyebrow {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+}
+
+/* End of IDInize Digital Library CSS */
