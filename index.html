@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IDInize Digital Library</title>
+
+    <meta name="description" content="ห้องสมุดดิจิทัลด้านการชลประทาน การบริหารจัดการน้ำ และการพัฒนาความรู้">
+
+    <meta name="theme-color" content="#0B2545">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-content">
+            <div class="brand">
+                <a href="index.html">IDInize</a>
+                <span>Digital Library</span>
+            </div>
+
+            <nav aria-label="เมนูหลัก">
+                <a href="#home">หน้าแรก</a>
+                <a href="#library">คลังหนังสือ</a>
+                <a href="#about">เกี่ยวกับเรา</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="home" class="hero">
+            <div class="container">
+
+                <p class="eyebrow">
+                    IDINIZE DIGITAL KNOWLEDGE PLATFORM
+                </p>
+
+                <h1>IDInize Digital Library</h1>
+
+                <h2>ห้องสมุดดิจิทัลเพื่อการเรียนรู้</h2>
+
+                <p>
+                    ศูนย์กลางองค์ความรู้ด้านการชลประทาน
+                    การบริหารจัดการน้ำ และการพัฒนาวิชาชีพ
+                </p>
+
+                <div class="search-box">
+                    <label for="searchInput">
+                        ค้นหาหนังสือ
+                    </label>
+
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="ค้นหาชื่อหนังสือ ผู้แต่ง หรือคำสำคัญ..."
+                        autocomplete="off"
+                    >
+
+                    <button id="searchButton" type="button">
+                        ค้นหา
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="statistics">
+            <div class="container stats-grid">
+
+                <div class="stat-card">
+                    <strong id="totalBooks">—</strong>
+                    <span>หนังสือทั้งหมด</span>
+                </div>
+
+                <div class="stat-card">
+                    <strong id="totalCategories">—</strong>
+                    <span>หมวดหมู่ความรู้</span>
+                </div>
+
+                <div class="stat-card">
+                    <strong id="totalFeatured">—</strong>
+                    <span>หนังสือแนะนำ</span>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="featured" class="section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <h2>หนังสือแนะนำ</h2>
+                    <p>Featured Books</p>
+                </div>
+
+                <div id="featuredBooks" class="book-grid">
+                </div>
+
+            </div>
+        </section>
+
+        <section id="library" class="section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <h2>คลังหนังสือดิจิทัล</h2>
+                    <p>Digital Book Collection</p>
+                </div>
+
+                <div class="filters">
+
+                    <label for="categoryFilter">หมวดหมู่</label>
+
+                    <select id="categoryFilter">
+                        <option value="">ทุกหมวดหมู่</option>
+                    </select>
+
+                    <label for="subcategoryFilter">หมวดหมู่ย่อย</label>
+
+                    <select id="subcategoryFilter">
+                        <option value="">ทุกหมวดหมู่ย่อย</option>
+                    </select>
+
+                    <label for="languageFilter">ภาษา</label>
+
+                    <select id="languageFilter">
+                        <option value="">ทุกภาษา</option>
+                    </select>
+
+                </div>
+
+                <p id="resultCount" aria-live="polite"></p>
+
+                <div id="loading" role="status">
+                    กำลังเตรียมข้อมูลหนังสือ...
+                </div>
+
+                <div id="errorMessage" role="alert" hidden>
+                </div>
+
+                <div id="bookList" class="book-grid">
+                </div>
+
+            </div>
+        </section>
+
+        <section id="about" class="section about-section">
+            <div class="container">
+
+                <h2>เกี่ยวกับ IDInize Digital Library</h2>
+
+                <p>
+                    ห้องสมุดดิจิทัลที่มุ่งรวบรวมและจัดระบบองค์ความรู้
+                    เพื่อสนับสนุนการเรียนรู้ การปฏิบัติงาน
+                    และการพัฒนาศักยภาพบุคลากร
+                    ด้านการชลประทานและการบริหารจัดการน้ำ
+                </p>
+
+                <p>
+                    การเผยแพร่เอกสารเป็นไปตามสิทธิ์
+                    และเงื่อนไขของเจ้าของผลงานแต่ละรายการ
+                </p>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+
+            <h3>IDInize Digital Library</h3>
+
+            <p>Knowledge for Learning and Development</p>
+
+            <p>&copy; 2026 IDInize</p>
+
+            <small>Version 1.0</small>
+
+        </div>
+    </footer>
+
+</body>
+</html>
